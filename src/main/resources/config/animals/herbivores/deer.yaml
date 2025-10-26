@@ -1,0 +1,6 @@
+name: Deer
+icon : 🦌
+maxWeight : 300
+maxAmount: 20
+maxSpeed: 4
+maxFood: 50

@@ -1,0 +1,4 @@
+name: Plant
+icon :  🌱
+maxWeight : 1
+maxAmount: 200
